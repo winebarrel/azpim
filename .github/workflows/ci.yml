@@ -21,7 +21,7 @@ jobs:
       - uses: actions/setup-go@v7
         with:
           go-version-file: go.mod
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10.0.0
       - run: make TEST_OPTS='-coverprofile=coverage.txt'
       - uses: codecov/codecov-action@v7
         with:
